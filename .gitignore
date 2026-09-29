@@ -12,6 +12,12 @@ raw_data/
 tmp/
 
 # 研究资料库(体量大:文献 PDF、幻灯片、传感器手册等)
-nose/
 papers/
 slides/
+
+# 早期实验记录(notebook 自带输出,单个可达 32MB)
+experiments/
+
+# PQ 采集数据
+pq_reader/data/
+pq_reader/recordings/

@@ -1,4 +1,4 @@
-// Auto-generated from nose/chirp_train_50ms.wav (first 50 ms).
+// Auto-generated from experiments/audio/chirp_train_50ms.wav (first 50 ms).
 // Single logarithmic chirp: 200 -> 12000 Hz over 50 ms, amplitude 0.1.
 // Sample rate 48000 Hz, mono, 16-bit PCM.
 #pragma once
