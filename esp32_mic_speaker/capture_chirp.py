@@ -7,7 +7,7 @@
   设备空闲时会输出 ASCII 状态行，本脚本只在其间发送命令。
 
 数据落在 <repo>/raw_data/nosense/ 下，每次采集一个 WAV + 会话日志 CSV。
-PQ module 用 nose/pq_i2c_reader 的脚本分开单独采集，不做同时记录。
+PQ module 用 pq_reader 的脚本分开单独采集，不做同时记录。
 """
 from __future__ import annotations
 
