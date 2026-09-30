@@ -1,0 +1,1975 @@
+PROTEL NETLIST 2.0
+[
+DESIGNATOR
+U1
+FOOTPRINT
+MIC-SMD_6P-L3.5-W2.7-P0.90-BL
+PARTTYPE
+ICS-43434_C5656610
+DESCRIPTION
+指向性:全指向;信噪比:64dB;灵敏度:-26dB;
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Symbol
+ICS-43434_C5656610
+Designator
+U1
+Device
+ICS-43434_C5656610
+Unique ID
+gge1
+Name
+ICS-43434
+Reuse Block
+
+Group ID
+
+Channel ID
+
+LCSC Part Name
+1.65V~3.63V
+Supplier Part
+C5656610
+Manufacturer
+TDK InvenSense(应美盛)
+Manufacturer Part
+ICS-43434
+Supplier Footprint
+LGA-6(3.5x2.7)
+JLCPCB Part Class
+Extended Part
+Datasheet
+https://item.szlcsc.com/datasheet/ICS-43434/6577565.html
+Supplier
+LCSC
+Direction
+全指向
+Voltage - Supply
+1.65V~3.63V
+Current Consumption
+550uA
+S/N Ratio
+64dB
+Sensitivity
+-26dB
+Output Type
+I2S
+Length
+3.5mm
+Width
+2.65mm
+Height
+0.98mm
+Operating Temperature
+-40℃~+85℃
+Features
+全向拾音
+Description
+指向性:全指向;信噪比:64dB;灵敏度:-26dB;
+3D Model Title
+MIC-SMD_6P-L3.5-W2.7-P0.90-BL
+
+*
+]
+[
+DESIGNATOR
+U3
+FOOTPRINT
+WIRELM-SMD_ESP32-S3-WROOM-1U
+PARTTYPE
+ESP32-S3-WROOM-1U-N16R8
+DESCRIPTION
+核心芯片:ESP32-S3R8;频率:2.4GHz;发射功率:20.5dBm;接收灵敏度:-103.5dBm;
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Symbol
+ESP32-S3-WROOM-1U-N16R8
+Designator
+U3
+Device
+ESP32-S3-WROOM-1U-N16R8
+Unique ID
+gge2
+Name
+ESP32-S3-WROOM-1U-N16R8
+Reuse Block
+
+Group ID
+
+Channel ID
+
+LCSC Part Name
+不带固件 2.4GHz Wi-Fi (802.11b/g/n) + 蓝牙 5 (LE) 模组
+Supplier Part
+C3013946
+Manufacturer
+ESPRESSIF(乐鑫)
+Manufacturer Part
+ESP32-S3-WROOM-1U-N16R8
+Supplier Footprint
+SMD,19.2x18mm
+JLCPCB Part Class
+Extended Part
+Datasheet
+https://item.szlcsc.com/datasheet/ESP32-S3-WROOM-1U-N16R8/3522416.html
+Supplier
+LCSC
+Utilized IC / Part
+ESP32-S3R8
+Wireless Standard
+Bluetooth5.0
+Interface Type
+I2C；GPIO；JTAG；UART；SPI；PWM；SDIO；ADC；USB；I2S
+Value
+2.4GHz
+Output Power
+20.5dBm
+Voltage - Supply
+3V~3.6V
+Receive  Current
+95mA
+Send  Current
+355mA
+Sensitivity
+-103.5dBm
+Operating Temperature
+-40℃~+65℃
+Description
+核心芯片:ESP32-S3R8;频率:2.4GHz;发射功率:20.5dBm;接收灵敏度:-103.5dBm;
+3D Model Title
+WIRELM-SMD_ESP32-S3-WROOM-1U
+
+*
+]
+[
+DESIGNATOR
+U2
+FOOTPRINT
+TQFN-16_L3.0-W3.0-P0.50-BL-EP1.5
+PARTTYPE
+MAX98357AETE+T
+DESCRIPTION
+功放类型:D类功放;扬声器通道数:-;输出功率:3.2W×1@4Ω;静态电流(Iq):2.4mA;
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Symbol
+MAX98357AETE+T
+Designator
+U2
+Device
+MAX98357AETE+T
+Unique ID
+gge6
+Name
+MAX98357AETE+T
+Reuse Block
+
+Group ID
+
+Channel ID
+
+LCSC Part Name
+微型、低成本、PCM 类 D 级放大器具有 AB 级性能
+Supplier Part
+C910544
+Manufacturer
+ADI(亚德诺)/MAXIM(美信)
+Manufacturer Part
+MAX98357AETE+T
+Supplier Footprint
+TQFN-16-EP(3x3)
+JLCPCB Part Class
+Extended Part
+Datasheet
+https://item.szlcsc.com/datasheet/MAX98357AETE%252BT/978950.html
+Supplier
+LCSC
+Class
+D类功放
+Speaker Channels
+-
+Output Power
+3.2W×1@4Ω
+Voltage - Supply
+2.5V~5.5V
+Total Harmonic Distortion + Noise (THD+N)
+-
+Quiescent Current
+2.4mA
+Operating Temperature
+-40℃~+85℃
+Power Supply Rejection Ratio (PSRR)
+77dB
+Efficiency
+92%
+Description
+功放类型:D类功放;扬声器通道数:-;输出功率:3.2W×1@4Ω;静态电流(Iq):2.4mA;
+3D Model Title
+TQFN-16_L3.0-W3.0-P0.50-BL-EP1.5
+
+*
+]
+[
+DESIGNATOR
+C2
+FOOTPRINT
+C0603
+PARTTYPE
+CAP_0603
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Designator
+C2
+Symbol
+Capacitance
+Device
+CAP_0603
+Unique ID
+gge9
+Name
+100nF
+Reuse Block
+
+Group ID
+
+Channel ID
+
+Value
+100nF
+Supplier Footprint
+0603
+Description
+
+Sim Model
+
+Sim Model Title
+
+Sim Model Path
+
+NGSpice Model
+
+NGSpice Model Title
+
+NGspice Model Path
+
+3D Model Title
+C0603_L1.6-W0.8-H0.8
+
+*
+]
+[
+DESIGNATOR
+R2
+FOOTPRINT
+R0603
+PARTTYPE
+Res_0603
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Designator
+R2
+Symbol
+电阻
+Device
+Res_0603
+Unique ID
+gge10
+Name
+10K
+Reuse Block
+
+Group ID
+
+Channel ID
+
+Supplier Footprint
+0603
+Value
+10K
+Description
+
+Sim Model
+
+Sim Model Title
+
+Sim Model Path
+
+NGSpice Model
+
+NGSpice Model Title
+
+NGspice Model Path
+
+3D Model Title
+R0603
+
+*
+]
+[
+DESIGNATOR
+C4
+FOOTPRINT
+C0603
+PARTTYPE
+CAP_0603
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Designator
+C4
+Symbol
+Capacitance
+Device
+CAP_0603
+Unique ID
+gge11
+Name
+100nF
+Reuse Block
+
+Group ID
+
+Channel ID
+
+Supplier Footprint
+0603
+Value
+100nF
+Description
+
+Sim Model
+
+Sim Model Title
+
+Sim Model Path
+
+NGSpice Model
+
+NGSpice Model Title
+
+NGspice Model Path
+
+3D Model Title
+C0603_L1.6-W0.8-H0.8
+
+*
+]
+[
+DESIGNATOR
+EN
+FOOTPRINT
+SW-SMD_L3.9-W3.0-P4.45
+PARTTYPE
+TS-1088-AR02016
+DESCRIPTION
+电路结构:单刀单掷;按钮形状:圆形按钮;作用力:1.6N;安装方式:立贴;开关长度:3.9mm;开关宽度:3mm;开关高度:2mm;带支架:不带支架;触点电流:50mA;额定电压:12V;带灯:-;工作寿命:10万次;
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Symbol
+TS-1088-AR02016
+Designator
+EN
+Device
+TS-1088-AR02016
+Unique ID
+gge12
+Name
+TS-1088-AR02016
+Reuse Block
+
+Group ID
+
+Channel ID
+
+LCSC Part Name
+3.9*3*2mm 立贴 轻触开关
+Supplier Part
+C720477
+Manufacturer
+XUNPU(讯普)
+Manufacturer Part
+TS-1088-AR02016
+Supplier Footprint
+SMD,4x3mm
+JLCPCB Part Class
+Basic Part
+Datasheet
+https://item.szlcsc.com/datasheet/TS-1088-AR02016/763484.html
+Supplier
+LCSC
+Circuit
+单刀单掷
+Actuator Style
+圆形按钮
+Operating Force
+1.6N
+Mounting Type
+立贴
+Length
+3.9mm
+Width
+3mm
+Switch Height
+2mm
+with Bracket
+不带支架
+Contact Current
+50mA
+Voltage Rating
+12V
+Actuator/Cap Color
+黑色
+With Lamp
+-
+IP Rating
+-
+Termination Style
+SMD接片
+Life
+10万次
+Operating Temperature
+-30℃~+80℃
+Description
+电路结构:单刀单掷;按钮形状:圆形按钮;作用力:1.6N;安装方式:立贴;开关长度:3.9mm;开关宽度:3mm;开关高度:2mm;带支架:不带支架;触点电流:50mA;额定电压:12V;带灯:-;工作寿命:10万次;
+3D Model Title
+SW-SMD_L3.9-W2.9-H2.0-LS4.8
+
+*
+]
+[
+DESIGNATOR
+BOOT
+FOOTPRINT
+SW-SMD_L3.9-W3.0-P4.45
+PARTTYPE
+TS-1088-AR02016
+DESCRIPTION
+电路结构:单刀单掷;按钮形状:圆形按钮;作用力:1.6N;安装方式:立贴;开关长度:3.9mm;开关宽度:3mm;开关高度:2mm;带支架:不带支架;触点电流:50mA;额定电压:12V;带灯:-;工作寿命:10万次;
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Symbol
+TS-1088-AR02016
+Designator
+BOOT
+Device
+TS-1088-AR02016
+Name
+TS-1088-AR02016
+Unique ID
+gge13
+Reuse Block
+
+Group ID
+
+Channel ID
+
+LCSC Part Name
+3.9*3*2mm 立贴 轻触开关
+Supplier Part
+C720477
+Manufacturer
+XUNPU(讯普)
+Manufacturer Part
+TS-1088-AR02016
+Supplier Footprint
+SMD,4x3mm
+JLCPCB Part Class
+Basic Part
+Datasheet
+https://item.szlcsc.com/datasheet/TS-1088-AR02016/763484.html
+Supplier
+LCSC
+Circuit
+单刀单掷
+Actuator Style
+圆形按钮
+Operating Force
+1.6N
+Mounting Type
+立贴
+Length
+3.9mm
+Width
+3mm
+Switch Height
+2mm
+with Bracket
+不带支架
+Contact Current
+50mA
+Voltage Rating
+12V
+Actuator/Cap Color
+黑色
+With Lamp
+-
+IP Rating
+-
+Termination Style
+SMD接片
+Life
+10万次
+Operating Temperature
+-30℃~+80℃
+Description
+电路结构:单刀单掷;按钮形状:圆形按钮;作用力:1.6N;安装方式:立贴;开关长度:3.9mm;开关宽度:3mm;开关高度:2mm;带支架:不带支架;触点电流:50mA;额定电压:12V;带灯:-;工作寿命:10万次;
+3D Model Title
+SW-SMD_L3.9-W2.9-H2.0-LS4.8
+
+*
+]
+[
+DESIGNATOR
+R1
+FOOTPRINT
+R0603
+PARTTYPE
+Res_0603
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Designator
+R1
+Symbol
+电阻
+Device
+Res_0603
+Name
+10K
+Unique ID
+gge21
+Reuse Block
+
+Group ID
+
+Channel ID
+
+Supplier Footprint
+0603
+Value
+10K
+Description
+
+Sim Model
+
+Sim Model Title
+
+Sim Model Path
+
+NGSpice Model
+
+NGSpice Model Title
+
+NGspice Model Path
+
+3D Model Title
+R0603
+
+*
+]
+[
+DESIGNATOR
+USB2
+FOOTPRINT
+USB-C-SMD_USBC1-AM-063
+PARTTYPE
+USBC1-AM-063
+DESCRIPTION
+连接器类型:Type-C;协议标准:USB 3.1;公母:公;安装方式:卧贴;触点数量:16P;端口数量:1;额定电流 - 电源:5A;工作温度:-30℃~+85℃;
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Symbol
+USBC1-AM-063
+Designator
+USB2
+Device
+USBC1-AM-063
+Unique ID
+gge23
+Name
+USBC1-AM-063
+LCSC Part Name
+Type-C 公 卧贴
+Supplier Part
+C50305670
+Manufacturer
+CHIN-BAN(勤本)
+Manufacturer Part
+USBC1-AM-063
+Supplier Footprint
+SMD
+JLCPCB Part Class
+Extended Part
+Datasheet
+https://item.szlcsc.com/datasheet/USBC1-AM-063/52896327.html
+Supplier
+LCSC
+Connector Type
+Type-C
+Protocol Standard
+USB 3.1
+Gender
+公
+Mounting Type
+卧贴
+Number of Contacts
+16P
+Number of Ports
+1
+Current Rating-Power
+5A
+Connect-Disconnect Life
+1万次
+Length
+13.75mm
+Detection color
+黑色
+Operating Temperature
+-30℃~+85℃
+Description
+连接器类型:Type-C;协议标准:USB 3.1;公母:公;安装方式:卧贴;触点数量:16P;端口数量:1;额定电流 - 电源:5A;工作温度:-30℃~+85℃;
+3D Model Title
+USB-C-SMD_USBC1-AM-063
+
+*
+]
+[
+DESIGNATOR
+R5
+FOOTPRINT
+R0603
+PARTTYPE
+Res_0603
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Designator
+R5
+Symbol
+电阻
+Device
+Res_0603
+Unique ID
+gge25
+Name
+5.1K
+Reuse Block
+
+Group ID
+
+Channel ID
+
+Value
+5.1K
+Supplier Footprint
+0603
+Description
+
+Sim Model
+
+Sim Model Title
+
+Sim Model Path
+
+NGSpice Model
+
+NGSpice Model Title
+
+NGspice Model Path
+
+3D Model Title
+R0603
+
+*
+]
+[
+DESIGNATOR
+R6
+FOOTPRINT
+R0603
+PARTTYPE
+Res_0603
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Designator
+R6
+Symbol
+电阻
+Device
+Res_0603
+Unique ID
+gge26
+Name
+10K
+Reuse Block
+
+Group ID
+
+Channel ID
+
+Value
+10K
+Supplier Footprint
+0603
+Description
+
+Sim Model
+
+Sim Model Title
+
+Sim Model Path
+
+NGSpice Model
+
+NGSpice Model Title
+
+NGspice Model Path
+
+3D Model Title
+R0603
+
+*
+]
+[
+DESIGNATOR
+LED2
+FOOTPRINT
+LED0603-RD-YELLOW
+PARTTYPE
+LTST-C191KSKT
+DESCRIPTION
+灯头类型:-;发光颜色:黄色;正向压降(Vf):2.1V;功率:75mW;正向电流:20mA;波长:584.5nm~597nm;二极管配置:独立二极管;透镜颜色:无色透明透镜;色温:-;发光强度:104mcd;发光角度:130°;载带方式:-;工作温度:-55℃~+85℃;
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Symbol
+LTST-C191KSKT
+Designator
+LED2
+Device
+LTST-C191KSKT
+Name
+LTST-C191KSKT
+Unique ID
+gge27
+Reuse Block
+
+Group ID
+
+Channel ID
+
+LCSC Part Name
+黄灯
+Supplier Part
+C125100
+Manufacturer
+LITEON(光宝)
+Manufacturer Part
+LTST-C191KSKT
+Supplier Footprint
+0603
+JLCPCB Part Class
+Extended Part
+Datasheet
+https://item.szlcsc.com/datasheet/LTST-C191KSKT/136376.html
+Supplier
+LCSC
+Lamp Holder Type
+-
+Illumination Color
+黄色
+Voltage - Forward(Vf)
+2.1V
+Power(Watts)
+75mW
+Forward Current
+20mA
+Wavelength - Dominant
+584.5nm~597nm
+Peak Wavelength
+588nm
+Diode Configuration
+独立二极管
+Lens Color
+无色透明透镜
+Color Temperature
+-
+Luminous Intensity
+104mcd
+Viewing Angle
+130°
+Mounting Style
+-
+Operating Temperature
+-55℃~+85℃
+Description
+灯头类型:-;发光颜色:黄色;正向压降(Vf):2.1V;功率:75mW;正向电流:20mA;波长:584.5nm~597nm;二极管配置:独立二极管;透镜颜色:无色透明透镜;色温:-;发光强度:104mcd;发光角度:130°;载带方式:-;工作温度:-55℃~+85℃;
+3D Model Title
+LED0603-RD-YELLOW
+
+*
+]
+[
+DESIGNATOR
+C3
+FOOTPRINT
+C0603
+PARTTYPE
+CAP_0603
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Designator
+C3
+Symbol
+Capacitance
+Device
+CAP_0603
+Unique ID
+gge28
+Name
+100nF
+Reuse Block
+
+Group ID
+
+Channel ID
+
+Supplier Footprint
+0603
+Value
+100nF
+Description
+
+Sim Model
+
+Sim Model Title
+
+Sim Model Path
+
+NGSpice Model
+
+NGSpice Model Title
+
+NGspice Model Path
+
+3D Model Title
+C0603_L1.6-W0.8-H0.8
+
+*
+]
+[
+DESIGNATOR
+R7
+FOOTPRINT
+R0603
+PARTTYPE
+Res_0603
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Designator
+R7
+Symbol
+电阻
+Device
+Res_0603
+Unique ID
+gge29
+Name
+100K
+Reuse Block
+
+Group ID
+
+Channel ID
+
+Value
+100K
+Supplier Footprint
+0603
+Description
+
+Sim Model
+
+Sim Model Title
+
+Sim Model Path
+
+NGSpice Model
+
+NGSpice Model Title
+
+NGspice Model Path
+
+3D Model Title
+R0603
+
+*
+]
+[
+DESIGNATOR
+R10
+FOOTPRINT
+R0603
+PARTTYPE
+Res_0603
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Designator
+R10
+Symbol
+电阻
+Device
+Res_0603
+Unique ID
+gge32
+Name
+100K
+Reuse Block
+
+Group ID
+
+Channel ID
+
+Value
+100K
+Supplier Footprint
+0603
+Description
+
+Sim Model
+
+Sim Model Title
+
+Sim Model Path
+
+NGSpice Model
+
+NGSpice Model Title
+
+NGspice Model Path
+
+3D Model Title
+R0603
+
+*
+]
+[
+DESIGNATOR
+R11
+FOOTPRINT
+R0603
+PARTTYPE
+Res_0603
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Designator
+R11
+Symbol
+电阻
+Device
+Res_0603
+Unique ID
+gge33
+Name
+2K
+Reuse Block
+
+Group ID
+
+Channel ID
+
+Value
+2K
+Supplier Footprint
+0603
+Description
+
+Sim Model
+
+Sim Model Title
+
+Sim Model Path
+
+NGSpice Model
+
+NGSpice Model Title
+
+NGspice Model Path
+
+3D Model Title
+R0603
+
+*
+]
+[
+DESIGNATOR
+C10
+FOOTPRINT
+C0603
+PARTTYPE
+CAP_0603
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Designator
+C10
+Symbol
+Capacitance
+Device
+CAP_0603
+Unique ID
+gge34
+Name
+10uF
+Reuse Block
+
+Group ID
+
+Channel ID
+
+Value
+10uF
+Supplier Footprint
+0603
+Description
+
+Sim Model
+
+Sim Model Title
+
+Sim Model Path
+
+NGSpice Model
+
+NGSpice Model Title
+
+NGspice Model Path
+
+3D Model Title
+C0603_L1.6-W0.8-H0.8
+
+*
+]
+[
+DESIGNATOR
+C11
+FOOTPRINT
+C0603
+PARTTYPE
+CAP_0603
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Designator
+C11
+Symbol
+Capacitance
+Device
+CAP_0603
+Name
+1uF
+Unique ID
+gge35
+Reuse Block
+
+Group ID
+
+Channel ID
+
+Value
+1uF
+Supplier Footprint
+0603
+Description
+
+Sim Model
+
+Sim Model Title
+
+Sim Model Path
+
+NGSpice Model
+
+NGSpice Model Title
+
+NGspice Model Path
+
+3D Model Title
+C0603_L1.6-W0.8-H0.8
+
+*
+]
+[
+DESIGNATOR
+SPEAKER
+FOOTPRINT
+CONN-TH_2P-P2.50_HX-2.54MM-2P-ZZ-MS
+PARTTYPE
+HX-XH2.54-2PZZ
+DESCRIPTION
+插针结构:1x2P;间距:2.54mm;安装方式:直插;参考系列:XH;总PIN数:2P;排数:1;每排PIN数:2;行距:-;额定电流:3A;触头材质:黄铜;触头镀层:锡;工作温度:-25℃~+85℃;
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Symbol
+HX-XH2.54-2PZZ
+Designator
+SPEAKER
+Device
+HX-XH2.54-2PZZ
+Unique ID
+gge40
+Name
+HX-XH2.54-2PZZ
+Reuse Block
+
+Group ID
+
+Channel ID
+
+LCSC Part Name
+1x2P 间距:2.54mm 直插 系列:XH
+Supplier Part
+C42391660
+Manufacturer
+hanxia(韩下)
+Manufacturer Part
+HX-XH2.54-2PZZ
+Supplier Footprint
+插件,P=2.5mm
+JLCPCB Part Class
+Extended Part
+Datasheet
+https://item.szlcsc.com/datasheet/HX-XH2.54-2PZZ/44326932.html
+Supplier
+LCSC
+3D Model Title
+CONN-TH_2P-P2.50_HX-2.54MM-2P-ZZ-MS
+Pins Structure
+1x2P
+Pitch
+2.54mm
+Mounting Type
+直插
+Reference Series
+XH
+Number of Pins
+2P
+Number of Rows
+1
+Number of PINs Per Row
+2
+Row Spacing
+-
+Current Rating
+3A
+Contact Material
+黄铜
+Contact Plating
+锡
+Operating Temperature
+-25℃~+85℃
+Voltage Rating
+250V
+Plastic Material
+PA66
+Flame Retardant Rating
+UL94V-0
+Color
+白色
+Description
+插针结构:1x2P;间距:2.54mm;安装方式:直插;参考系列:XH;总PIN数:2P;排数:1;每排PIN数:2;行距:-;额定电流:3A;触头材质:黄铜;触头镀层:锡;工作温度:-25℃~+85℃;
+
+*
+]
+[
+DESIGNATOR
+R8
+FOOTPRINT
+R0603
+PARTTYPE
+Res_0603
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Designator
+R8
+Symbol
+电阻
+Device
+Res_0603
+Unique ID
+gge41
+Supplier Footprint
+0603
+3D Model Title
+R0603
+Value
+22
+Name
+22
+Description
+
+Sim Model
+
+Sim Model Title
+
+Sim Model Path
+
+NGSpice Model
+
+NGSpice Model Title
+
+NGspice Model Path
+
+Reuse Block
+
+Group ID
+
+Channel ID
+
+
+*
+]
+[
+DESIGNATOR
+R9
+FOOTPRINT
+R0603
+PARTTYPE
+Res_0603
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Designator
+R9
+Symbol
+电阻
+Device
+Res_0603
+Unique ID
+gge42
+Supplier Footprint
+0603
+3D Model Title
+R0603
+Value
+22
+Name
+22
+Description
+
+Sim Model
+
+Sim Model Title
+
+Sim Model Path
+
+NGSpice Model
+
+NGSpice Model Title
+
+NGspice Model Path
+
+Reuse Block
+
+Group ID
+
+Channel ID
+
+
+*
+]
+[
+DESIGNATOR
+U4
+FOOTPRINT
+SOT-25-5_L2.9-W1.6-P0.95-LS2.8-BL
+PARTTYPE
+AP2112K-3.3TRG1
+DESCRIPTION
+输出极性:正极;工作电压:6V;输出电压:3.3V;输出电流:600mA;电源纹波抑制比(PSRR):65dB@(1kHz);输出类型:固定;
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Symbol
+AP2112K-3.3TRG1
+Designator
+U4
+Device
+AP2112K-3.3TRG1
+Unique ID
+gge43
+Name
+AP2112K-3.3TRG1
+Reuse Block
+
+Group ID
+
+Channel ID
+
+LCSC Part Name
+3.3V 600mA 6V
+Supplier Part
+C51118
+Manufacturer
+DIODES(美台)
+Manufacturer Part
+AP2112K-3.3TRG1
+Supplier Footprint
+SOT-25-5
+JLCPCB Part Class
+Extended Part
+Datasheet
+https://item.szlcsc.com/datasheet/AP2112K-3.3TRG1/52131.html
+Supplier
+LCSC
+Output Configuration
+正极
+Voltage - Supply
+6V
+Output Voltage
+3.3V
+Output Current
+600mA
+Power Supply Rejection Ratio (PSRR)
+65dB@(1kHz)
+Voltage Dropout
+250mV@(600mA)
+standby current
+55uA
+Noise
+50uVrms
+Features
+使能控制；短路保护；输出放电；过流保护；热关断
+Operating Temperature
+-40℃~+85℃@(Ta)
+Output Type
+固定
+Number of Outputs
+1
+Description
+输出极性:正极;工作电压:6V;输出电压:3.3V;输出电流:600mA;电源纹波抑制比(PSRR):65dB@(1kHz);输出类型:固定;
+3D Model Title
+SOT-25-5_L2.9-W1.6-P0.95-LS2.8-BL
+
+*
+]
+[
+DESIGNATOR
+C12
+FOOTPRINT
+C0603
+PARTTYPE
+CAP_0603
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Designator
+C12
+Symbol
+Capacitance
+Device
+CAP_0603
+Value
+1uF
+Name
+1uF
+Unique ID
+gge20_0
+Reuse Block
+
+Group ID
+
+Channel ID
+
+Supplier Footprint
+0603
+3D Model Title
+C0603_L1.6-W0.8-H0.8
+Description
+
+Sim Model
+
+Sim Model Title
+
+Sim Model Path
+
+NGSpice Model
+
+NGSpice Model Title
+
+NGspice Model Path
+
+
+*
+]
+[
+DESIGNATOR
+C13
+FOOTPRINT
+C0603
+PARTTYPE
+CAP_0603
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Designator
+C13
+Symbol
+Capacitance
+Device
+CAP_0603
+Value
+1uF
+Name
+1uF
+Unique ID
+gge20_1
+Reuse Block
+
+Group ID
+
+Channel ID
+
+Supplier Footprint
+0603
+3D Model Title
+C0603_L1.6-W0.8-H0.8
+Description
+
+Sim Model
+
+Sim Model Title
+
+Sim Model Path
+
+NGSpice Model
+
+NGSpice Model Title
+
+NGspice Model Path
+
+
+*
+]
+[
+DESIGNATOR
+R12
+FOOTPRINT
+R0603
+PARTTYPE
+Res_0603
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Designator
+R12
+Symbol
+电阻
+Device
+Res_0603
+Unique ID
+gge18_0
+Name
+10K
+Reuse Block
+
+Group ID
+
+Channel ID
+
+Supplier Footprint
+0603
+3D Model Title
+R0603
+Value
+10K
+Description
+
+Sim Model
+
+Sim Model Title
+
+Sim Model Path
+
+NGSpice Model
+
+NGSpice Model Title
+
+NGspice Model Path
+
+
+*
+]
+[
+DESIGNATOR
+LED3
+FOOTPRINT
+LED0603-RD-YELLOW
+PARTTYPE
+LTST-C191KSKT
+DESCRIPTION
+灯头类型:-;发光颜色:黄色;正向压降(Vf):2.1V;功率:75mW;正向电流:20mA;波长:584.5nm~597nm;二极管配置:独立二极管;透镜颜色:无色透明透镜;色温:-;发光强度:104mcd;发光角度:130°;载带方式:-;工作温度:-55℃~+85℃;
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Symbol
+LTST-C191KSKT
+Designator
+LED3
+Device
+LTST-C191KSKT
+Unique ID
+gge19_0
+Name
+LTST-C191KSKT
+Reuse Block
+
+Group ID
+
+Channel ID
+
+LCSC Part Name
+黄灯
+Supplier Part
+C125100
+Manufacturer
+LITEON(光宝)
+Manufacturer Part
+LTST-C191KSKT
+Supplier Footprint
+0603
+JLCPCB Part Class
+Extended Part
+Datasheet
+https://item.szlcsc.com/datasheet/LTST-C191KSKT/136376.html
+Supplier
+LCSC
+3D Model Title
+LED0603-RD-YELLOW
+Lamp Holder Type
+-
+Illumination Color
+黄色
+Voltage - Forward(Vf)
+2.1V
+Power(Watts)
+75mW
+Forward Current
+20mA
+Wavelength - Dominant
+584.5nm~597nm
+Peak Wavelength
+588nm
+Diode Configuration
+独立二极管
+Lens Color
+无色透明透镜
+Color Temperature
+-
+Luminous Intensity
+104mcd
+Viewing Angle
+130°
+Mounting Style
+-
+Operating Temperature
+-55℃~+85℃
+Description
+灯头类型:-;发光颜色:黄色;正向压降(Vf):2.1V;功率:75mW;正向电流:20mA;波长:584.5nm~597nm;二极管配置:独立二极管;透镜颜色:无色透明透镜;色温:-;发光强度:104mcd;发光角度:130°;载带方式:-;工作温度:-55℃~+85℃;
+
+*
+]
+[
+DESIGNATOR
+R3
+FOOTPRINT
+R0603
+PARTTYPE
+Res_0603
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Designator
+R3
+Symbol
+电阻
+Device
+Res_0603
+Unique ID
+gge44
+Supplier Footprint
+0603
+3D Model Title
+R0603
+Value
+100K
+Name
+100K
+Description
+
+Sim Model
+
+Sim Model Title
+
+Sim Model Path
+
+NGSpice Model
+
+NGSpice Model Title
+
+NGspice Model Path
+
+Reuse Block
+
+Group ID
+
+Channel ID
+
+
+*
+]
+[
+DESIGNATOR
+C1
+FOOTPRINT
+C0603
+PARTTYPE
+CAP_0603
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Designator
+C1
+Symbol
+Capacitance
+Device
+CAP_0603
+Unique ID
+gge9_0
+Name
+10uF
+Reuse Block
+
+Group ID
+
+Channel ID
+
+Value
+10uF
+Supplier Footprint
+0603
+Description
+
+Sim Model
+
+Sim Model Title
+
+Sim Model Path
+
+NGSpice Model
+
+NGSpice Model Title
+
+NGspice Model Path
+
+3D Model Title
+C0603_L1.6-W0.8-H0.8
+
+*
+]
+(
+I2S_WS 
+U1-1 ICS-43434_C5656610-WS Passive 
+U3-4 ESP32-S3-WROOM-1U-N16R8-IO4 Passive 
+U2-14 MAX98357AETE+T-LRCLK Passive 
+)
+(
+GND 
+U1-2 ICS-43434_C5656610-LR Passive 
+U1-3 ICS-43434_C5656610-GND Passive 
+U3-41 ESP32-S3-WROOM-1U-N16R8-GND Passive 
+U3-1 ESP32-S3-WROOM-1U-N16R8-GND Passive 
+U3-40 ESP32-S3-WROOM-1U-N16R8-GND Passive 
+U2-3 MAX98357AETE+T-GND Passive 
+U2-11 MAX98357AETE+T-GND Passive 
+U2-15 MAX98357AETE+T-GND Passive 
+U2-17 MAX98357AETE+T-EP Passive 
+C2-2 CAP_0603-2 Input   
+C4-1 CAP_0603-1 Input   
+EN-1 TS-1088-AR02016-1 Passive 
+BOOT-1 TS-1088-AR02016-1 Passive 
+USB2-B1A12 USBC1-AM-063-GND Passive 
+USB2-A1B12 USBC1-AM-063-GND Passive 
+R5-1 Res_0603-1 Input   
+LED2-1 LTST-C191KSKT-- Passive 
+C3-1 CAP_0603-1 Input   
+R7-2 Res_0603-2 Input   
+C10-1 CAP_0603-1 Input   
+C11-1 CAP_0603-1 Input   
+U4-2 AP2112K-3.3TRG1-GND Passive 
+C12-2 CAP_0603-2 Input   
+C13-2 CAP_0603-2 Input   
+LED3-1 LTST-C191KSKT-- Passive 
+R3-1 Res_0603-1 Input   
+C1-2 CAP_0603-2 Input   
+)
+(
+I2S_BCLK 
+U1-4 ICS-43434_C5656610-SCK Passive 
+U3-5 ESP32-S3-WROOM-1U-N16R8-IO5 Passive 
+U2-16 MAX98357AETE+T-BCLK Passive 
+)
+(
+3V3 
+U1-5 ICS-43434_C5656610-VDD Passive 
+U3-2 ESP32-S3-WROOM-1U-N16R8-3V3 Passive 
+C2-1 CAP_0603-1 Input   
+R2-2 Res_0603-2 Input   
+R1-2 Res_0603-2 Input   
+C3-2 CAP_0603-2 Input   
+U4-5 AP2112K-3.3TRG1-VOUT Passive 
+C13-1 CAP_0603-1 Input   
+R12-2 Res_0603-2 Input   
+C1-1 CAP_0603-1 Input   
+)
+(
+MIC_DATA 
+U1-6 ICS-43434_C5656610-SD Passive 
+U3-16 ESP32-S3-WROOM-1U-N16R8-IO46 Passive 
+R7-1 Res_0603-1 Input   
+)
+(
+$1N129 
+U3-14 ESP32-S3-WROOM-1U-N16R8-IO20 Passive 
+R9-2 Res_0603-2 Input   
+)
+(
+$1N131 
+U3-13 ESP32-S3-WROOM-1U-N16R8-IO19 Passive 
+R8-2 Res_0603-2 Input   
+)
+(
+SD_MODE 
+U3-12 ESP32-S3-WROOM-1U-N16R8-IO8 Passive 
+R11-1 Res_0603-1 Input   
+)
+(
+MAX_DATA 
+U3-7 ESP32-S3-WROOM-1U-N16R8-IO7 Passive 
+U2-1 MAX98357AETE+T-DIN Passive 
+)
+(
+EN 
+U3-3 ESP32-S3-WROOM-1U-N16R8-EN Passive 
+R2-1 Res_0603-1 Input   
+C4-2 CAP_0603-2 Input   
+EN-2 TS-1088-AR02016-2 Passive 
+)
+(
+BOOT 
+U3-27 ESP32-S3-WROOM-1U-N16R8-IO0 Passive 
+BOOT-2 TS-1088-AR02016-2 Passive 
+R1-1 Res_0603-1 Input   
+)
+(
+$1N107 
+U2-2 MAX98357AETE+T-GAIN_SLOT Passive 
+R10-1 Res_0603-1 Input   
+)
+(
+$1N104 
+U2-4 MAX98357AETE+T-SD_MODE# Passive 
+R11-2 Res_0603-2 Input   
+R3-2 Res_0603-2 Input   
+)
+(
++5V 
+U2-7 MAX98357AETE+T-VDD Passive 
+U2-8 MAX98357AETE+T-VDD Passive 
+USB2-B4A9 USBC1-AM-063-VBUS Passive 
+USB2-A4B9 USBC1-AM-063-VBUS Passive 
+R6-2 Res_0603-2 Input   
+R10-2 Res_0603-2 Input   
+C10-2 CAP_0603-2 Input   
+C11-2 CAP_0603-2 Input   
+U4-1 AP2112K-3.3TRG1-VIN Passive 
+U4-3 AP2112K-3.3TRG1-EN Passive 
+C12-1 CAP_0603-1 Input   
+)
+(
+$1N115 
+U2-9 MAX98357AETE+T-OUTP Passive 
+SPEAKER-2 HX-XH2.54-2PZZ-2 Passive 
+)
+(
+$1N114 
+U2-10 MAX98357AETE+T-OUTN Passive 
+SPEAKER-1 HX-XH2.54-2PZZ-1 Passive 
+)
+(
+D+ 
+USB2-B6 USBC1-AM-063-DP2 Passive 
+USB2-A6 USBC1-AM-063-DP1 Passive 
+R9-1 Res_0603-1 Input   
+)
+(
+D- 
+USB2-A7 USBC1-AM-063-DN1 Passive 
+USB2-B7 USBC1-AM-063-DN2 Passive 
+R8-1 Res_0603-1 Input   
+)
+(
+$1N49 
+USB2-A5 USBC1-AM-063-CC1 Passive 
+R5-2 Res_0603-2 Input   
+)
+(
+$1N64 
+R6-1 Res_0603-1 Input   
+LED2-2 LTST-C191KSKT-+ Passive 
+)
+(
+$1N139 
+R12-1 Res_0603-1 Input   
+LED3-2 LTST-C191KSKT-+ Passive 
+)
